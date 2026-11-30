@@ -1,0 +1,28 @@
+{
+  "id": "hardin-a235310-alphabet-comparison",
+  "revision": 3,
+  "problem_ids": [
+    "hardin-a235310-alphabet-comparison",
+    "hardin-a235280-alphabet-comparison",
+    "hardin-a235310-common-recurrence",
+    "hardin-a235280-common-recurrence",
+    "hardin-a235319-common-recurrence",
+    "hardin-a235270-diagonal-recurrence"
+  ],
+  "topic": "Alphabet comparisons for constant-stress rectangular arrays",
+  "title": "Hardin's alphabet comparisons and sharp recurrences for constant-stress arrays",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer R. H. Hardin's alphabet comparisons in OEIS A235280, A235310 and A235319 (the ‘Empirical: T(n,k)’ comments introduced in revision 2, 5 January 2014) for every positive alphabet increment by extending the deficit-two checkerboard argument of Ma and Zhang to arbitrary deficit. Alternating row profiles give the minimal axis recurrences of orders nine, fourteen and eighteen, respectively, at every width of at least three columns. Products of the axis roots and an exact integer certificate give the minimal order-eleven diagonal recurrence for A235270.",
+  "summary": "The fixed-deficit count equals twice the low block-sum count. Alternating row profiles give the minimal constant-coefficient polynomial at each width, and products of axis roots give the minimal square-diagonal recurrence at deficit three.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://raw.githubusercontent.com/the-omega-institute/trureturing/0193c4e73267dda5d296aed6e5d7f165340058e7/D5/S3/Combinatorics/TraceAvoidingArrays/Recurrence/HardinA235280A235310Alphabet.lean"
+}
